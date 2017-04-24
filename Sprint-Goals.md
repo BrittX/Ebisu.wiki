@@ -9,7 +9,7 @@ Welcome to the Ebisu wiki!
   Reach
    * Start designing a program for Ebisu
 
-# Sprint #6 (4/24 - ?)
+# Sprint #6 (4/24 - 5/1)
    ### Hardware
     * Fully secure accelerometer to breadboard for constant data
     * Incorporate accelerometer and flex sensor code into one file so data prints to one text file
