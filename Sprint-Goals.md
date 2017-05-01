@@ -16,3 +16,12 @@ Welcome to the Ebisu wiki!
    ### Software
     * Add configuration file option
     * Complete separation of testing and training regimes
+
+# Spring #7 (5/1 - ?)
+  ### Hardware
+    * Get more gestures done so they can be trained
+    * Figure out how to do real time streaming of data into the perceptron for instant learning
+  ### Software
+    * Complete auto learning 
+    * Incorporate the new training files into the Perceptron
+    * Add exportable NN file (so the Net can send out the gestures that its already learned)
