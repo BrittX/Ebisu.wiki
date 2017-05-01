@@ -25,3 +25,4 @@ Welcome to the Ebisu wiki!
     * Complete auto learning 
     * Incorporate the new training files into the Perceptron
     * Add exportable NN file (so the Net can send out the gestures that its already learned)
+    * Add pre-processing stage for gesture identification
